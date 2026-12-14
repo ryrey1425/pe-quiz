@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>🏊 PE 1 &amp; 4 Mastery — All-Hard Detail &amp; Understanding Quiz by Muhammad Reynard Fawwaz Nuriansyah</title>
+  <meta name="description" content="Physical Education 1 &amp; 4 Mastery Quiz! Covers Fitness &amp; HRF Components, Fitness Tests (BMI, Karvonen THR, Beep Test, Score Cutoffs), 10 Training Principles &amp; FITT, 7 Exercise Types, Pinggang Pinoy &amp; Nutrients, 6 Eating Disorders, Swimming History/Fundamentals/Strokes, and Outdoor Recreation Organizing &amp; Safety." />
+  <meta property="og:title" content="🏊 PE 1 &amp; 4 Mastery — All-Hard Detail &amp; Concept Quiz (From Muhammad Reynard Fawwaz Nuriansyah)" />
+  <meta property="og:description" content="108 high-detail PE 1 &amp; 4 questions across ALL 10 official AdDU SHS handouts &amp; decks! Formulas, cutoffs, biomechanics, differential diagnosis, and instant reshuffled Repeat on any miss! 💖🔥" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#06b6d4" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏊</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=1" />
+</head>
+<body data-stage="start">
+  <!-- Ultra-Smooth 60fps Colorful Static-Mesh + Lightweight Parallax Background -->
+  <div class="bg-stage" aria-hidden="true">
+    <div class="mesh-glow glow-1"></div>
+    <div class="mesh-glow glow-2"></div>
+    <div class="dot-pattern"></div>
+    <div id="floating-stickers" class="floating-stickers"></div>
+  </div>
+
+  <!-- Full-Screen Confetti Particle Canvas (Auto-stops when idle) -->
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+  <!-- Floating Score / Combo Popups Layer -->
+  <div id="popups-layer" aria-hidden="true"></div>
+
+  <!-- Top Utility Bar -->
+  <header class="top-bar">
+    <button id="btn-home" class="pill-btn pill-home hidden" type="button" aria-label="Back to start">
+      <span>🏠</span><span class="pill-label">Home</span>
+    </button>
+
+    <div class="brand-chip">
+      <span>🏊</span>
+      <span>PE 1 &amp; 4 • Mastery</span>
+    </div>
+
+    <div class="top-actions">
+      <button id="btn-notes" class="pill-btn pill-notes" type="button" title="Open Full PE 1 &amp; 4 Study Guide">
+        <span>📖</span><span class="pill-label">Full Info</span>
+      </button>
+      <button id="btn-sound" class="pill-btn pill-sound" type="button" title="Toggle Sound Effects" aria-pressed="true">
+        <span id="sound-icon">🔊</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <!-- ==================== 1. START / HERO SCREEN ==================== -->
+    <section id="screen-start" class="screen active">
+      <div class="hero-card candy-frame">
+        <div class="love-from-ribbon">
+          💌 From your boyfriend, <strong>Muhammad Reynard Fawwaz Nuriansyah</strong> 💖
+        </div>
+
+        <div class="hero-mascot-wrap">
+          <div class="hero-mascot">🏅</div>
+          <div class="orbit-tag orbit-1">💪 HRF &amp; FITT</div>
+          <div class="orbit-tag orbit-2">🥗 Nutrition</div>
+          <div class="orbit-tag orbit-3">🏊 Swimming</div>
+          <div class="orbit-tag orbit-4">🏕️ Outdoor</div>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="gradient-text">PHYSICAL EDUCATION 1 &amp; 4</span>
+          <span class="hero-sub-title">DETAIL + DEEP UNDERSTANDING HARD EDITION! 🔥🌊</span>
+        </h1>
+
+        <p class="hero-desc">
+          Covers <strong>100% of ALL 10 AdDU SHS PE Decks &amp; Handouts</strong> — Fitness &amp; HRF Tests, BMI &amp; Karvonen THR, 10 Training Principles &amp; FITT, 7 Exercise Types, Pinggang Pinoy &amp; 6 Eating Disorders, Swimming History/Fundamentals/Strokes, and Outdoor Recreation Organizing &amp; Safety! Built for <strong>razor-sharp detail AND true topic mastery</strong> with instant reshuffled <strong>Repeat</strong> on any miss! 🧠🔥
+        </p>
+
+        <!-- 🎯 4-PILLAR PE MASTERY BLUEPRINT STRIP -->
+        <div class="exam-blueprint-box" aria-label="4 PE Mastery Pillars">
+          <div class="ebp-header">
+            <span>🎯 4-PILLAR PE EXAM MASTERY BLUEPRINT</span>
+            <button id="btn-open-matrix-hero" class="ebp-cheat-btn" type="button">📖 Open Master Formulas &amp; Cutoffs Sheet</button>
+          </div>
+          <div class="ebp-pills">
+            <span class="ebp-pill ebp-1">① Exact Concepts &amp; Why</span>
+            <span class="ebp-pill ebp-2">② Formulas, Cutoffs &amp; Numbers</span>
+            <span class="ebp-pill ebp-3">③ Mechanics &amp; Procedures</span>
+            <span class="ebp-pill ebp-4">④ Diagnosis &amp; Scenarios</span>
+          </div>
+        </div>
+
+        <!-- Difficulty Ladder Preview -->
+        <div class="ladder-preview" aria-label="5 Hard-to-God-Tier Difficulty Stages">
+          <div class="ladder-pill lp-1"><span>🌶️</span><small>1. HARD</small></div>
+          <div class="ladder-arrow">➜</div>
+          <div class="ladder-pill lp-2"><span>🔥</span><small>2. V. HARD</small></div>
+          <div class="ladder-arrow">➜</div>
+          <div class="ladder-pill lp-3"><span>⚡</span><small>3. BRUTAL</small></div>
+          <div class="ladder-arrow">➜</div>
+          <div class="ladder-pill lp-4"><span>🌋</span><small>4. INSANE</small></div>
+          <div class="ladder-arrow">➜</div>
+          <div class="ladder-pill lp-5"><span>👑</span><small>5. GOD-TIER</small></div>
+        </div>
+
+        <!-- Cute Name Input -->
+        <div class="name-box">
+          <label for="player-name" class="name-label">Your cute nickname (optional) 💖</label>
+          <input
+            id="player-name"
+            type="text"
+            maxlength="24"
+            placeholder="e.g. Love, Babe, Champion..."
+            autocomplete="off"
+          />
+        </div>
+
+        <!-- Main Mode Buttons -->
+        <div class="mode-grid">
+          <button id="btn-start-full" class="mega-btn mega-primary" type="button">
+            <span class="mega-badge">ALL 55 HARD Qs 🔥</span>
+            <span class="mega-title">🚀 Full PE Hard Adventure</span>
+            <span class="mega-sub">55 Qs • Stage 1 Hard ➜ Stage 5 God-Tier • Every PE Deck &amp; Handout</span>
+          </button>
+
+          <button id="btn-start-sprint" class="mega-btn mega-secondary" type="button">
+            <span class="mega-badge">FAST HARD CRAM ⚡</span>
+            <span class="mega-title">⚡ Quick 15-Q Hard Sprint</span>
+            <span class="mega-sub">3 sharp Qs per stage • Hits every single PE unit fast</span>
+          </button>
+        </div>
+
+        <!-- 🧪 APPLIED SCENARIOS, MATH & DIAGNOSIS MODE BANNER -->
+        <button id="btn-start-application" class="mega-btn mega-application" type="button">
+          <span class="mega-badge app-badge">🎯 UNDERSTANDING + CALCULATIONS! 🔥</span>
+          <span class="mega-title">🧪 APPLIED SCENARIOS, MATH &amp; DIAGNOSIS (28 Qs)</span>
+          <span class="mega-sub">📐 BMI &amp; Karvonen THR Math • 🩺 Eating Disorder &amp; First-Aid Diagnosis • 🏊 Stroke &amp; Training Cases</span>
+        </button>
+
+        <!-- 😈 NIGHTMARE GENIUS CHALLENGE BANNER -->
+        <button id="btn-start-nightmare" class="mega-btn mega-nightmare" type="button">
+          <span class="mega-badge nightmare-badge">😈 FINE-PRINT DETAIL GAUNTLET 💀</span>
+          <span class="mega-title">💀 NIGHTMARE GENIUS GAUNTLET (25 BRUTAL Qs)</span>
+          <span class="mega-sub">✍️ Zero-Choice Exact Recall • 😈 Slide Cutoffs, Years, Calories &amp; Organ % • 🔄 Instant Repeat</span>
+        </button>
+
+        <!-- ALL 9 PE UNITS VISIBLE RIGHT HERE! -->
+        <div class="lessons-section">
+          <div class="lessons-header">
+            <h3>📚 All 9 PE Units &amp; Handouts (Tap to Quiz or Study Full Notes!)</h3>
+          </div>
+          <div id="lesson-cards-grid" class="lesson-cards-grid"></div>
+        </div>
+
+        <div class="hero-footer-row">
+          <button id="btn-open-notes-hero" class="link-pill" type="button">
+            📖 Open Complete PE 1 &amp; 4 Study Guide
+          </button>
+          <span class="perk-pill">🔄 Instant Repeat on Any Miss</span>
+          <span class="perk-pill">💌 Sweet Hints from Reynard</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. QUIZ GAMEPLAY SCREEN ==================== -->
+    <section id="screen-quiz" class="screen">
+      <!-- Live HUD Bar -->
+      <div class="hud-panel">
+        <div class="hud-top">
+          <div class="stage-chip" id="hud-stage-chip">
+            <span id="hud-stage-emoji">🌶️</span>
+            <div>
+              <div class="stage-chip-code" id="hud-stage-code">STAGE 1 • HARD</div>
+              <div class="stage-chip-name" id="hud-stage-name">Sharp Warm-Up</div>
+            </div>
+          </div>
+
+          <div class="hud-stats">
+            <div class="stat-pill stat-xp">
+              <span>⭐</span><span id="hud-score">0</span><small>XP</small>
+            </div>
+            <div class="stat-pill stat-streak" id="hud-streak-pill">
+              <span>🔥</span><span id="hud-streak">0</span>
+            </div>
+            <button id="btn-hint" class="stat-pill stat-hint" type="button" title="Use a Sweet Hint from Reynard!">
+              <span>💌</span><span id="hud-hints">5</span><small>Hints</small>
+            </button>
+          </div>
+        </div>
+
+        <!-- Stage Progress Ladder + Rainbow Bar -->
+        <div class="stage-dots" id="stage-dots" aria-label="Stage progress">
+          <div class="s-dot" data-s="1">🌶️</div>
+          <div class="s-dot" data-s="2">🔥</div>
+          <div class="s-dot" data-s="3">⚡</div>
+          <div class="s-dot" data-s="4">🌋</div>
+          <div class="s-dot" data-s="5">👑</div>
+        </div>
+
+        <div class="progress-wrap">
+          <div class="progress-track">
+            <div id="progress-fill" class="progress-fill" style="width: 0%"></div>
+          </div>
+          <div class="progress-meta">
+            <span id="hud-q-counter">Question 1 / 55</span>
+            <span id="hud-fever-label" class="fever-label">ALL-HARD Mode 🔥</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Question Card -->
+      <article id="quiz-card" class="quiz-card">
+        <div class="q-meta-row">
+          <span id="q-lesson-badge" class="lesson-badge">💪 Unit 1 • Fitness &amp; HRF</span>
+          <span id="q-type-badge" class="type-badge">Multiple Choice</span>
+        </div>
+
+        <h2 id="q-prompt" class="q-prompt">Loading question...</h2>
+
+        <!-- Sweet Hint Reveal Box -->
+        <div id="hint-box" class="hint-box hidden">
+          <span class="hint-icon">💌</span>
+          <div>
+            <strong>Sweet Hint from your boyfriend Muhammad Reynard Fawwaz Nuriansyah:</strong>
+            <span id="hint-text"></span>
+          </div>
+        </div>
+
+        <!-- Interactive Answer Zone -->
+        <div id="answer-zone" class="answer-zone"></div>
+
+        <!-- Feedback Banner + Next Button -->
+        <div id="feedback-box" class="feedback-box hidden">
+          <div class="feedback-header">
+            <span id="feedback-emoji" class="feedback-emoji">🎉</span>
+            <div>
+              <div id="feedback-title" class="feedback-title">Slay!! Too smart!</div>
+              <div id="feedback-xp" class="feedback-xp">+120 XP</div>
+            </div>
+          </div>
+          <p id="feedback-explain" class="feedback-explain"></p>
+          <div class="feedback-actions">
+            <button id="btn-redo" class="redo-btn hidden" type="button">
+              🔄 Repeat This Question (Learn It!)
+            </button>
+            <button id="btn-next" class="next-btn" type="button">
+              Continue ➜
+            </button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ==================== 3. STAGE TRANSITION SCREEN ==================== -->
+    <section id="screen-stage" class="screen">
+      <div class="stage-banner-card candy-frame">
+        <div class="stage-clear-burst" id="stage-clear-emoji">🏅</div>
+        <div class="stage-clear-kicker" id="stage-clear-kicker">STAGE 1 COMPLETE!</div>
+        <h2 class="stage-clear-title" id="stage-clear-title">Stage 1 Cleared!</h2>
+        <p class="stage-clear-msg" id="stage-clear-msg"></p>
+
+        <div class="stage-mini-stats">
+          <div class="mini-stat-box">
+            <div class="mini-val" id="stage-acc">100%</div>
+            <div class="mini-lbl">Stage Accuracy</div>
+          </div>
+          <div class="mini-stat-box">
+            <div class="mini-val" id="stage-total-xp">1200</div>
+            <div class="mini-lbl">Total XP</div>
+          </div>
+          <div class="mini-stat-box">
+            <div class="mini-val" id="stage-best-streak">11🔥</div>
+            <div class="mini-lbl">Best Streak</div>
+          </div>
+        </div>
+
+        <div class="next-stage-preview">
+          <div class="nsp-label">NEXT LEVEL UNLOCKED:</div>
+          <div class="nsp-row">
+            <span id="nsp-emoji" class="nsp-emoji">🔥</span>
+            <div>
+              <div id="nsp-name" class="nsp-name">Stage 2: Conditioning Surge</div>
+              <div id="nsp-sub" class="nsp-sub">Difficulty: VERY HARD • Biomechanics &amp; Formulas</div>
+            </div>
+          </div>
+          <p id="nsp-cheer" class="nsp-cheer"></p>
+        </div>
+
+        <button id="btn-enter-next-stage" class="mega-btn mega-primary" type="button">
+          <span class="mega-title" id="btn-next-stage-label">🚀 Enter Stage 2!</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== 4. FINAL RESULTS SCREEN ==================== -->
+    <section id="screen-results" class="screen">
+      <div class="results-card candy-frame">
+        <div class="rank-medal" id="res-medal">
+          <span id="res-rank">S+</span>
+        </div>
+        <div class="res-kicker" id="res-kicker">PE 1 &amp; 4 GOLD MEDAL QUEEN 🏅</div>
+        <h2 class="res-title" id="res-title">You Did Amazing, Love!! 💖</h2>
+        <p class="res-love-note" id="res-love-note"></p>
+        <div class="boyfriend-sig">
+          💌 Always cheering for you — from your boyfriend, <strong>Muhammad Reynard Fawwaz Nuriansyah</strong> 💖✨
+        </div>
+
+        <div class="res-stats-grid">
+          <div class="res-stat rs-1">
+            <div class="rs-val" id="res-score-frac">55/55</div>
+            <div class="rs-lbl">Correct</div>
+          </div>
+          <div class="res-stat rs-2">
+            <div class="rs-val" id="res-accuracy">100%</div>
+            <div class="rs-lbl">Accuracy</div>
+          </div>
+          <div class="res-stat rs-3">
+            <div class="rs-val" id="res-xp">9000</div>
+            <div class="rs-lbl">Total XP</div>
+          </div>
+          <div class="res-stat rs-4">
+            <div class="rs-val" id="res-streak">20🔥</div>
+            <div class="rs-lbl">Max Streak</div>
+          </div>
+        </div>
+
+        <!-- Stage-by-Stage Difficulty Breakdown -->
+        <div class="breakdown-box">
+          <h3 class="breakdown-title">🌈 Stage-by-Stage Difficulty Breakdown</h3>
+          <div id="res-breakdown-bars" class="breakdown-bars"></div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="results-actions">
+          <button id="btn-retry-missed" class="mega-btn mega-warn hidden" type="button">
+            <span class="mega-title" id="btn-retry-missed-label">🔁 Practice Missed Questions</span>
+            <span class="mega-sub">Turn every single miss into a 100% flex!</span>
+          </button>
+
+          <div class="results-btn-row">
+            <button id="btn-share-score" class="action-btn ab-pink" type="button">
+              💌 Copy Score Card for Reynard
+            </button>
+            <button id="btn-play-again" class="action-btn ab-cyan" type="button">
+              🔄 Play Again
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== CHEAT SHEET / NOTES MODAL ==================== -->
+  <div id="notes-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="notes-modal-title">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div>
+          <div class="modal-kicker">ALL 10 OFFICIAL ADDU SHS PE HANDOUTS &amp; SLIDE DECKS ✨</div>
+          <h2 id="notes-modal-title">📖 Complete PE 1 &amp; 4 Study Guide</h2>
+        </div>
+        <button id="btn-close-notes" class="close-btn" type="button" aria-label="Close notes">✕</button>
+      </div>
+      <div class="modal-controls">
+        <input id="notes-search" type="search" placeholder="Search anything (e.g. Karvonen, Beep Test, Interference, Pinggang Pinoy, ARFID, Butterfly, Cura Personalis)..." />
+        <div id="notes-filter-chips" class="notes-filter-chips"></div>
+      </div>
+      <div id="notes-content" class="notes-content"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="questions.js?v=1"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>
